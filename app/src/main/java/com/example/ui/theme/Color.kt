@@ -1,0 +1,31 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val MushafPaperLight = Color(0xFFFBF7EE)
+val MushafPaperSurfaceLight = Color(0xFFF3ECE0)
+val MushafPaperElevatedLight = Color(0xFFFAF5EA)
+val DeepEmeraldLight = Color(0xFF0E4A39)
+val DeepEmeraldContainerLight = Color(0xFFD9EAE3)
+val MutedGoldLight = Color(0xFFB38B34)
+val MutedGoldContainerLight = Color(0xFFF2E6CA)
+val ArabicInkLight = Color(0xFF1C1914)
+val BodyInkLight = Color(0xFF332E27)
+val MutedInkLight = Color(0xFF6B6254)
+val HairlineLight = Color(0xFFDDD2BE)
+val AyahHighlightLight = Color(0x36C9A24B)
+val AyahNumberBadgeLight = Color(0xFF8C691F)
+
+val MushafPaperDark = Color(0xFF121614)
+val MushafPaperSurfaceDark = Color(0xFF1A201D)
+val MushafPaperElevatedDark = Color(0xFF212824)
+val DeepEmeraldDark = Color(0xFF4CA888)
+val DeepEmeraldContainerDark = Color(0xFF17362B)
+val MutedGoldDark = Color(0xFFD4B161)
+val MutedGoldContainerDark = Color(0xFF352C18)
+val ArabicInkDark = Color(0xFFF1EBDE)
+val BodyInkDark = Color(0xFFD7D0C1)
+val MutedInkDark = Color(0xFF9C9486)
+val HairlineDark = Color(0xFF2C3530)
+val AyahHighlightDark = Color(0x3CD4B161)
+val AyahNumberBadgeDark = Color(0xFFD9B86B)

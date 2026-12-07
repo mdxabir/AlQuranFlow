@@ -1,0 +1,6 @@
+{
+  "name": "Al-Quran",
+  "description": "Complete 100% offline digital Quran Mushaf with authentic Uthmani Arabic script, 604 Madani pages, Bengali translations, and Bengali Tafsir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

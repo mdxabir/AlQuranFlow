@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Al-Quran</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_mushaf">Mushaf</string>
+    <string name="nav_index">Index</string>
+    <string name="nav_bookmarks">Saved</string>
+    <string name="nav_settings">Settings</string>
+    <string name="bismillah_arabic">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</string>
+    <string name="continue_reading">Continue Reading</string>
+    <string name="search_placeholder">Search Arabic, Bengali, Surah, Ayah, Juz…</string>
+    <string name="audio_channel_name">Offline Quran Recitation</string>
+    <string name="audio_channel_description">Controls for offline Quran audio playback</string>
+</resources>
